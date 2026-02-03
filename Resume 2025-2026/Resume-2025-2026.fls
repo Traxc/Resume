@@ -1,8 +1,8 @@
-PWD /Users/tonyreyes/Desktop/LATEX/Resume 2025-2026
+PWD /Users/tonyreyes/Resume/Resume 2025-2026
 INPUT /usr/local/texlive/2025/texmf.cnf
 INPUT /usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /Users/tonyreyes/Desktop/LATEX/Resume 2025-2026/Resume-2025-2026.tex
+INPUT /Users/tonyreyes/Resume/Resume 2025-2026/Resume-2025-2026.tex
 OUTPUT Resume-2025-2026.log
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls

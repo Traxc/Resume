@@ -1,10 +1,10 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.9)  15 SEP 2025 15:05
+This is pdfTeX, Version 3.141592653-2.6-1.40.27 (TeX Live 2025) (preloaded format=pdflatex 2025.4.9)  3 FEB 2026 11:58
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
  %&-line parsing enabled.
-**"/Users/tonyreyes/Desktop/LATEX/Resume 2025-2026/Resume-2025-2026.tex"
-(/Users/tonyreyes/Desktop/LATEX/Resume 2025-2026/Resume-2025-2026.tex
+**"/Users/tonyreyes/Resume/Resume 2025-2026/Resume-2025-2026.tex"
+(/Users/tonyreyes/Resume/Resume 2025-2026/Resume-2025-2026.tex
 LaTeX2e <2024-11-01> patch level 2
 L3 programming layer <2025-03-26>
 (/usr/local/texlive/2025/texmf-dist/tex/latex/base/article.cls
@@ -315,18 +315,18 @@ L3 programming layer <2025-03-26>
 LaTeX Font Warning: Some font shapes were not available, defaults substituted.
 
 Package rerunfilecheck Info: File `Resume-2025-2026.out' has not changed.
-(rerunfilecheck)             Checksum: C88988410E9AA49E260416192B400AF1;474.
+(rerunfilecheck)             Checksum: F3914148D22D628155A11CAD692FF852;464.
  ) 
 Here is how much of TeX's memory you used:
  10879 strings out of 469626
- 172326 string characters out of 5471005
+ 172305 string characters out of 5471005
  605534 words of memory out of 5000000
  37572 multiletter control sequences out of 15000+600000
  632752 words of font info for 63 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 75i,11n,79p,313b,456s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 75i,11n,79p,306b,456s stack positions out of 10000i,1000n,20000p,200000b,200000s
 </usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmbx12.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmcsc10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmr10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmsy6.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/amsfonts/cm/cmti10.pfb></usr/local/texlive/2025/texmf-dist/fonts/type1/public/cm-super/sfrm1000.pfb>
-Output written on Resume-2025-2026.pdf (1 page, 104263 bytes).
+Output written on Resume-2025-2026.pdf (1 page, 104003 bytes).
 PDF statistics:
  73 PDF objects out of 1000 (max. 8388607)
  53 compressed objects within 1 object stream
